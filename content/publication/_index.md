@@ -25,6 +25,7 @@ header:
 
 **Peer Reviewed Articles**
 - Moise, A.D., “'Toe the Party Line?' Campaign Effects on Voter-Party Congruence in European Elections”, West European Politics, forthcoming.
+- Kriesi, H., Moise, A.D., "Who Wants a European Army? An Assessment of Public Opinion", 2026, [Journal of Common Market Studies](https://onlinelibrary.wiley.com/doi/10.1111/jcms.70187)
 - Popic, T., Wagemann, M., Moise, A.D., Immergut, E.M., “Still a century of partisan politics? Partisanship, veto points, and European healthcare legislation, 1988-2019” Journal of European Public Policy, forthcoming.
 - Moise, A.D., "'Don’t Know, Don’t Care?' How information and institutional reform affect voting in supranational elections: Experimental evidence from the 2024 European Parliamentary elections", 2026, [European Political Science Review](https://www.cambridge.org/core/journals/european-political-science-review/article/dont-know-dont-care-how-information-and-institutional-reform-affect-voting-in-supranational-elections-experimental-evidence-from-the-2024-european-parliamentary-elections/095C8D2F7ADB563D484941A856549BC8).
 - Moise, A.D., Oana, I.-E., Truchlewski, Z., "Polity Building Outside-In: The Impact of Threat and Economic Vulnerability on Demand-Side Support for EU Defence Centralisation", 2026, [Journal of Common Market Studies](https://onlinelibrary.wiley.com/doi/10.1111/jcms.70144)
